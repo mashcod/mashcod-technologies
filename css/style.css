@@ -382,7 +382,13 @@ nav a:hover::after{
 
 .btn{
 
-    display:inline-block;
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    line-height:1.2;
 
     padding:16px 34px;
 
@@ -413,6 +419,28 @@ nav a:hover::after{
     background:transparent;
 
     border:2px solid white;
+
+}
+
+.learn-more{
+
+    margin-top:12px;
+
+}
+
+.learn-more a{
+
+    color:#1769d2;
+
+    font-weight:700;
+
+}
+
+.learn-more a:hover{
+
+    color:#0f4fa8;
+
+    text-decoration:underline;
 
 }
 
