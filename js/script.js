@@ -27,6 +27,8 @@ const hindiText = {
     '.training-panel p': ['सॉफ्टवेयर उद्योग के अनुभवी विशेषज्ञों से प्रशिक्षण लें। Java, Spring Boot, SQL, React, HTML, CSS, JavaScript, Salesforce, IntelliJ, Maven, Gradle, Git, GitHub, डेटाबेस, बैकएंड, फ्रंटएंड और फुल स्टैक विकास में विशेष प्रशिक्षण उपलब्ध है। समर और विंटर की इंटर्नशिप, नौकरी के लिए तैयार कौशल, प्लेसमेंट सहायता तथा एआई और एमएल का प्रशिक्षण भी उपलब्ध है।'],
     '#registerTrainingBtn': ['रजिस्टर करें'],
     '.hero-buttons .openContactOptionsBtn': ['पूछताछ', 'पूछताछ'],
+    '.hero-panel:first-child a[href="demo.html"]': ['डेमो वेबसाइट'],
+    '.training-panel a[href="demo.html"]': ['डेमो प्रोजेक्ट'],
     '#about .container > h2': ['हमारे बारे में'],
     '#about .section-text': ['अनुभवी उद्योग विशेषज्ञों वाला सॉफ्टवेयर परामर्श और प्रशिक्षण संस्थान। हम आपके व्यवसाय को वैश्विक बनाने के लिए सॉफ्टवेयर समाधान और सॉफ्टवेयर इंजीनियरों तथा विद्यार्थियों के लिए उद्योग आधारित प्रशिक्षण प्रदान करते हैं।'],
     '.experts-section > h3': ['हमारे विशेषज्ञों से मिलें'],
