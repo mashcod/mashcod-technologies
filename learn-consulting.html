@@ -23,6 +23,10 @@
         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
     <style>
+        body {
+            padding-top: var(--header-height, 80px);
+        }
+
         .page-hero {
             background: linear-gradient(135deg, #b45309, #f97316);
             color: #fff;
@@ -260,6 +264,21 @@
             </div>
         </div>
     </footer>
+
+    <script>
+        const siteHeader = document.querySelector('header');
+        const updateHeaderHeight = () => {
+            if (siteHeader) {
+                document.documentElement.style.setProperty('--header-height', `${siteHeader.getBoundingClientRect().height}px`);
+            }
+        };
+        updateHeaderHeight();
+        if (siteHeader && 'ResizeObserver' in window) {
+            new ResizeObserver(updateHeaderHeight).observe(siteHeader);
+        } else {
+            window.addEventListener('resize', updateHeaderHeight);
+        }
+    </script>
 
 </body>
 
